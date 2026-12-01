@@ -978,8 +978,8 @@
     "category": "Object Mapping & Serialization"
   },
   {
-    "name": "aaubry/YamlDotNet",
-    "url": "https://github.com/aaubry/YamlDotNet",
+    "name": "YamlDotNet/YamlDotNet",
+    "url": "https://github.com/YamlDotNet/YamlDotNet",
     "description": "YamlDotNet is a .NET library for YAML",
     "category": "Object Mapping & Serialization"
   },
@@ -1196,7 +1196,7 @@
   {
     "name": "Arcenox-co/TickerQ",
     "url": "https://github.com/Arcenox-co/TickerQ",
-    "description": "TickerQ is a fast, reflection-free background task scheduler for .NET built with source generators, EF Core integration, cron + time-based execution, and a real-time dashboard.",
+    "description": "Background jobs and workflows for .NET",
     "category": "Background Jobs & Scheduling"
   },
   {

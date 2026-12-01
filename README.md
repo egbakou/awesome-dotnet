@@ -190,7 +190,7 @@
 - [msgpack-cli](https://github.com/msgpack/msgpack-cli): MessagePack implementation for Common Language Infrastructure / msgpack.org\[C#\]
 - [Newtonsoft.Json](https://github.com/JamesNK/Newtonsoft.Json): Json.NET is a popular high-performance JSON framework for .NET
 - [protobuf](https://github.com/protocolbuffers/protobuf): Protocol Buffers - Google's data interchange format
-- [YamlDotNet](https://github.com/aaubry/YamlDotNet): YamlDotNet is a .NET library for YAML
+- [YamlDotNet](https://github.com/YamlDotNet/YamlDotNet): YamlDotNet is a .NET library for YAML
 
 ## Dependency Injection & Composition
 
@@ -235,7 +235,7 @@
 - [Pilgaard.BackgroundJobs](https://github.com/NielsPilgaard/Pilgaard.BackgroundJobs): A dotnet library for running background jobs in a scalable and performant manner. The jobs can trigger based on cron expressions, intervals or absolute datetime.
 - [quartznet](https://github.com/quartznet/quartznet): Quartz Enterprise Scheduler .NET
 - [TaskScheduler](https://github.com/dahall/TaskScheduler): Provides a .NET wrapper for the Windows Task Scheduler. It aggregates the multiple versions, provides an editor and allows for localization.
-- [TickerQ](https://github.com/Arcenox-co/TickerQ): TickerQ is a fast, reflection-free background task scheduler for .NET built with source generators, EF Core integration, cron + time-based execution, and a real-time dashboard.
+- [TickerQ](https://github.com/Arcenox-co/TickerQ): Background jobs and workflows for .NET
 
 ## Caching & Performance
 
