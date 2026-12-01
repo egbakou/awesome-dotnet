@@ -96,6 +96,7 @@
 
 ## Authentication & Security
 
+- [Abblix OIDC Server](https://github.com/Abblix/Oidc.Server): OpenID Foundation certified OAuth 2.0 and OpenID Connect server library for ASP.NET Core.
 - [ActiveLogin.Authentication](https://github.com/ActiveLogin/ActiveLogin.Authentication): Support Swedish BankID (svenskt BankID) authentication in .NET. Unofficial package, not created by BankID.
 - [AspNet.Security.OAuth.Providers](https://github.com/aspnet-contrib/AspNet.Security.OAuth.Providers): OAuth 2.0 social authentication providers for ASP.NET Core
 - [awesome-cryptography](https://github.com/sobolevn/awesome-cryptography): A curated list of cryptography resources and links.
