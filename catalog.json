@@ -1316,7 +1316,7 @@
   {
     "name": "serilog/serilog-sinks-async",
     "url": "https://github.com/serilog/serilog-sinks-async",
-    "description": "An asynchronous wrapper for Serilog sinks that logs on a background thread",
+    "description": "Moved to serilog/serilog. An asynchronous wrapper for Serilog sinks that logs on a background thread",
     "category": "Logging & Monitoring"
   },
   {
