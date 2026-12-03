@@ -261,7 +261,7 @@
 - [serilog](https://github.com/serilog/serilog): Simple .NET logging with fully-structured events
 - [serilog-enrichers-clientinfo](https://github.com/serilog-contrib/serilog-enrichers-clientinfo): Enrich logs with client IP, correlation id and HTTP request headers.
 - [serilog-settings-configuration](https://github.com/serilog/serilog-settings-configuration): A Serilog configuration provider that reads from Microsoft.Extensions.Configuration
-- [serilog-sinks-async](https://github.com/serilog/serilog-sinks-async): An asynchronous wrapper for Serilog sinks that logs on a background thread
+- [serilog-sinks-async](https://github.com/serilog/serilog-sinks-async): Moved to serilog/serilog. An asynchronous wrapper for Serilog sinks that logs on a background thread
 - [serilog-sinks-console](https://github.com/serilog/serilog-sinks-console): Write log events to System.Console as text or JSON, with ANSI theme support
 - [serilog-sinks-file](https://github.com/serilog/serilog-sinks-file): Write Serilog events to files in text and JSON formats, optionally rolling on time or size
 - [serilog-sinks-mssqlserver](https://github.com/serilog-mssql/serilog-sinks-mssqlserver): A Serilog sink that writes events to Microsoft SQL Server and Azure SQL
