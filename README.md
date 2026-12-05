@@ -186,7 +186,7 @@
 - [Mapster](https://github.com/MapsterMapper/Mapster): A fast, fun and stimulating object to object Mapper
 - [markdig](https://github.com/xoofx/markdig): A fast, powerful, CommonMark compliant, extensible Markdown processor for .NET
 - [MemoryPack](https://github.com/Cysharp/MemoryPack): Zero encoding extreme performance binary serializer for C# and Unity.
-- [MessagePack-CSharp](https://github.com/MessagePack-CSharp/MessagePack-CSharp): Extremely Fast MessagePack Serializer for C#(.NET, .NET Core, Unity, Xamarin). / msgpack.org\[C#\]
+- [MessagePack-CSharp](https://github.com/Cysharp/MessagePack-CSharp): The extremely fast MessagePack serializer for C#. / msgpack.org\[C#\]
 - [msgpack-cli](https://github.com/msgpack/msgpack-cli): MessagePack implementation for Common Language Infrastructure / msgpack.org\[C#\]
 - [Newtonsoft.Json](https://github.com/JamesNK/Newtonsoft.Json): Json.NET is a popular high-performance JSON framework for .NET
 - [protobuf](https://github.com/protocolbuffers/protobuf): Protocol Buffers - Google's data interchange format
@@ -260,10 +260,10 @@
 - [sentry-dotnet](https://github.com/getsentry/sentry-dotnet): Sentry SDK for .NET
 - [serilog](https://github.com/serilog/serilog): Simple .NET logging with fully-structured events
 - [serilog-enrichers-clientinfo](https://github.com/serilog-contrib/serilog-enrichers-clientinfo): Enrich logs with client IP, correlation id and HTTP request headers.
-- [serilog-settings-configuration](https://github.com/serilog/serilog-settings-configuration): A Serilog configuration provider that reads from Microsoft.Extensions.Configuration
+- [serilog-settings-configuration](https://github.com/serilog/serilog-settings-configuration): Now maintained in serilog/serilog. A Serilog configuration provider that reads from Microsoft.Extensions.Configuration.
 - [serilog-sinks-async](https://github.com/serilog/serilog-sinks-async): Moved to serilog/serilog. An asynchronous wrapper for Serilog sinks that logs on a background thread
-- [serilog-sinks-console](https://github.com/serilog/serilog-sinks-console): Write log events to System.Console as text or JSON, with ANSI theme support
-- [serilog-sinks-file](https://github.com/serilog/serilog-sinks-file): Write Serilog events to files in text and JSON formats, optionally rolling on time or size
+- [serilog-sinks-console](https://github.com/serilog/serilog-sinks-console): Moved to serilog/serilog. Write log events to System.Console as text or JSON, with ANSI theme support
+- [serilog-sinks-file](https://github.com/serilog/serilog-sinks-file): Moved to serilog/serilog. Write Serilog events to files in text and JSON formats, optionally rolling on time or size.
 - [serilog-sinks-mssqlserver](https://github.com/serilog-mssql/serilog-sinks-mssqlserver): A Serilog sink that writes events to Microsoft SQL Server and Azure SQL
 - [Serilog.Enrichers.Sensitive](https://github.com/serilog-contrib/Serilog.Enrichers.Sensitive): A Serilog LogEvent enricher that masks sensitive data
 - [ZeroLog](https://github.com/Abc-Arbitrage/ZeroLog): A high-performance, zero-allocation .NET logging library.

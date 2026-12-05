@@ -954,9 +954,9 @@
     "category": "Object Mapping & Serialization"
   },
   {
-    "name": "MessagePack-CSharp/MessagePack-CSharp",
-    "url": "https://github.com/MessagePack-CSharp/MessagePack-CSharp",
-    "description": "Extremely Fast MessagePack Serializer for C#(.NET, .NET Core, Unity, Xamarin). / msgpack.org[C#]",
+    "name": "Cysharp/MessagePack-CSharp",
+    "url": "https://github.com/Cysharp/MessagePack-CSharp",
+    "description": "The extremely fast MessagePack serializer for C#. / msgpack.org[C#]",
     "category": "Object Mapping & Serialization"
   },
   {
@@ -1310,7 +1310,7 @@
   {
     "name": "serilog/serilog-settings-configuration",
     "url": "https://github.com/serilog/serilog-settings-configuration",
-    "description": "A Serilog configuration provider that reads from Microsoft.Extensions.Configuration",
+    "description": "Now maintained in serilog/serilog. A Serilog configuration provider that reads from Microsoft.Extensions.Configuration.",
     "category": "Logging & Monitoring"
   },
   {
@@ -1322,13 +1322,13 @@
   {
     "name": "serilog/serilog-sinks-console",
     "url": "https://github.com/serilog/serilog-sinks-console",
-    "description": "Write log events to System.Console as text or JSON, with ANSI theme support",
+    "description": "Moved to serilog/serilog. Write log events to System.Console as text or JSON, with ANSI theme support",
     "category": "Logging & Monitoring"
   },
   {
     "name": "serilog/serilog-sinks-file",
     "url": "https://github.com/serilog/serilog-sinks-file",
-    "description": "Write Serilog events to files in text and JSON formats, optionally rolling on time or size",
+    "description": "Moved to serilog/serilog. Write Serilog events to files in text and JSON formats, optionally rolling on time or size.",
     "category": "Logging & Monitoring"
   },
   {
