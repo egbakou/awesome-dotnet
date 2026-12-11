@@ -902,7 +902,7 @@
   {
     "name": "Tim-Maes/Facet",
     "url": "https://github.com/Tim-Maes/Facet",
-    "description": "Generate DTOs, mappings, constructors and LINQ projections from your domain models.",
+    "description": "Declarative, compile-time source generator for .NET: generate DTOs, mappings and LINQ/EF Core projections from your domain models.",
     "category": "Object Mapping & Serialization"
   },
   {
@@ -1308,26 +1308,26 @@
     "category": "Logging & Monitoring"
   },
   {
-    "name": "serilog/serilog-settings-configuration",
-    "url": "https://github.com/serilog/serilog-settings-configuration",
+    "name": "serilog-archive/serilog-settings-configuration",
+    "url": "https://github.com/serilog-archive/serilog-settings-configuration",
     "description": "Now maintained in serilog/serilog. A Serilog configuration provider that reads from Microsoft.Extensions.Configuration.",
     "category": "Logging & Monitoring"
   },
   {
-    "name": "serilog/serilog-sinks-async",
-    "url": "https://github.com/serilog/serilog-sinks-async",
+    "name": "serilog-archive/serilog-sinks-async",
+    "url": "https://github.com/serilog-archive/serilog-sinks-async",
     "description": "Moved to serilog/serilog. An asynchronous wrapper for Serilog sinks that logs on a background thread",
     "category": "Logging & Monitoring"
   },
   {
-    "name": "serilog/serilog-sinks-console",
-    "url": "https://github.com/serilog/serilog-sinks-console",
+    "name": "serilog-archive/serilog-sinks-console",
+    "url": "https://github.com/serilog-archive/serilog-sinks-console",
     "description": "Moved to serilog/serilog. Write log events to System.Console as text or JSON, with ANSI theme support",
     "category": "Logging & Monitoring"
   },
   {
-    "name": "serilog/serilog-sinks-file",
-    "url": "https://github.com/serilog/serilog-sinks-file",
+    "name": "serilog-archive/serilog-sinks-file",
+    "url": "https://github.com/serilog-archive/serilog-sinks-file",
     "description": "Moved to serilog/serilog. Write Serilog events to files in text and JSON formats, optionally rolling on time or size.",
     "category": "Logging & Monitoring"
   },
