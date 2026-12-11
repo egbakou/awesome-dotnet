@@ -177,7 +177,7 @@
 ## Object Mapping & Serialization
 
 - [AutoMapper](https://github.com/LuckyPennySoftware/AutoMapper): A convention-based object-object mapper in .NET.
-- [Facet](https://github.com/Tim-Maes/Facet): Generate DTOs, mappings, constructors and LINQ projections from your domain models.
+- [Facet](https://github.com/Tim-Maes/Facet): Declarative, compile-time source generator for .NET: generate DTOs, mappings and LINQ/EF Core projections from your domain models.
 - [FastCloner](https://github.com/lofcz/FastCloner): The fastest deep cloning library for .NET – zero-config, works out of the box.
 - [FlatSharp](https://github.com/jamescourtney/FlatSharp): Fast, idiomatic C# implementation of Flatbuffers
 - [json-everything](https://github.com/json-everything/json-everything): System.Text.Json-based support for all of your JSON needs.
@@ -260,10 +260,10 @@
 - [sentry-dotnet](https://github.com/getsentry/sentry-dotnet): Sentry SDK for .NET
 - [serilog](https://github.com/serilog/serilog): Simple .NET logging with fully-structured events
 - [serilog-enrichers-clientinfo](https://github.com/serilog-contrib/serilog-enrichers-clientinfo): Enrich logs with client IP, correlation id and HTTP request headers.
-- [serilog-settings-configuration](https://github.com/serilog/serilog-settings-configuration): Now maintained in serilog/serilog. A Serilog configuration provider that reads from Microsoft.Extensions.Configuration.
-- [serilog-sinks-async](https://github.com/serilog/serilog-sinks-async): Moved to serilog/serilog. An asynchronous wrapper for Serilog sinks that logs on a background thread
-- [serilog-sinks-console](https://github.com/serilog/serilog-sinks-console): Moved to serilog/serilog. Write log events to System.Console as text or JSON, with ANSI theme support
-- [serilog-sinks-file](https://github.com/serilog/serilog-sinks-file): Moved to serilog/serilog. Write Serilog events to files in text and JSON formats, optionally rolling on time or size.
+- [serilog-settings-configuration](https://github.com/serilog-archive/serilog-settings-configuration): Now maintained in serilog/serilog. A Serilog configuration provider that reads from Microsoft.Extensions.Configuration.
+- [serilog-sinks-async](https://github.com/serilog-archive/serilog-sinks-async): Moved to serilog/serilog. An asynchronous wrapper for Serilog sinks that logs on a background thread
+- [serilog-sinks-console](https://github.com/serilog-archive/serilog-sinks-console): Moved to serilog/serilog. Write log events to System.Console as text or JSON, with ANSI theme support
+- [serilog-sinks-file](https://github.com/serilog-archive/serilog-sinks-file): Moved to serilog/serilog. Write Serilog events to files in text and JSON formats, optionally rolling on time or size.
 - [serilog-sinks-mssqlserver](https://github.com/serilog-mssql/serilog-sinks-mssqlserver): A Serilog sink that writes events to Microsoft SQL Server and Azure SQL
 - [Serilog.Enrichers.Sensitive](https://github.com/serilog-contrib/Serilog.Enrichers.Sensitive): A Serilog LogEvent enricher that masks sensitive data
 - [ZeroLog](https://github.com/Abc-Arbitrage/ZeroLog): A high-performance, zero-allocation .NET logging library.
