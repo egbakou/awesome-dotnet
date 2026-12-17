@@ -455,7 +455,7 @@
 ## Microservices & Distributed Systems
 
 - [akka.net](https://github.com/akkadotnet/akka.net): Canonical actor model implementation for .NET with local + distributed actors in C# and F#.
-- [dotnet-sdk](https://github.com/dapr/dotnet-sdk): Dapr SDK for .NET
+- [dotnet-sdk](https://github.com/dapr/dotnet-sdk): Dapr SDK for .NET. Build .NET microservices and C# workflows with durable execution, actors, pub/sub and state management, plus AI integration through Microsoft.Extensions.AI. Works with ASP.NET Core.
 - [EventFlow](https://github.com/eventflow/EventFlow): Async/await first CQRS+ES and DDD framework for .NET
 - [Ocelot](https://github.com/ThreeMammals/Ocelot): .NET API Gateway
 - [tye](https://github.com/dotnet/tye): Tye is a tool that makes developing, testing, and deploying microservices and distributed applications easier. Project Tye includes a local orchestrator to make developing microservices easier and …

@@ -2318,7 +2318,7 @@
   {
     "name": "dapr/dotnet-sdk",
     "url": "https://github.com/dapr/dotnet-sdk",
-    "description": "Dapr SDK for .NET",
+    "description": "Dapr SDK for .NET. Build .NET microservices and C# workflows with durable execution, actors, pub/sub and state management, plus AI integration through Microsoft.Extensions.AI. Works with ASP.NET Core.",
     "category": "Microservices & Distributed Systems"
   },
   {
