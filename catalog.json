@@ -2316,6 +2316,12 @@
     "category": "Microservices & Distributed Systems"
   },
   {
+    "name": "dotnet/dotnet-operator-sdk",
+    "url": "https://github.com/dotnet/dotnet-operator-sdk",
+    "description": "KubeOps is a Kubernetes operator sdk in dotnet. Strongly inspired by kubebuilder.",
+    "category": "Microservices & Distributed Systems"
+  },
+  {
     "name": "dapr/dotnet-sdk",
     "url": "https://github.com/dapr/dotnet-sdk",
     "description": "Dapr SDK for .NET. Build .NET microservices and C# workflows with durable execution, actors, pub/sub and state management, plus AI integration through Microsoft.Extensions.AI. Works with ASP.NET Core.",
