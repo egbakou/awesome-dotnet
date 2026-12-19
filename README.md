@@ -455,6 +455,7 @@
 ## Microservices & Distributed Systems
 
 - [akka.net](https://github.com/akkadotnet/akka.net): Canonical actor model implementation for .NET with local + distributed actors in C# and F#.
+- [dotnet-operator-sdk](https://github.com/dotnet/dotnet-operator-sdk): KubeOps is a Kubernetes operator sdk in dotnet. Strongly inspired by kubebuilder.
 - [dotnet-sdk](https://github.com/dapr/dotnet-sdk): Dapr SDK for .NET. Build .NET microservices and C# workflows with durable execution, actors, pub/sub and state management, plus AI integration through Microsoft.Extensions.AI. Works with ASP.NET Core.
 - [EventFlow](https://github.com/eventflow/EventFlow): Async/await first CQRS+ES and DDD framework for .NET
 - [Ocelot](https://github.com/ThreeMammals/Ocelot): .NET API Gateway
