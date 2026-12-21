@@ -2022,8 +2022,8 @@
     "category": "Office & Documents"
   },
   {
-    "name": "mini-software/Luovell",
-    "url": "https://github.com/mini-software/Luovell",
+    "name": "apache/luovell",
+    "url": "https://github.com/apache/luovell",
     "description": "Luovell is a .NET library for stream reading and writing spreadsheets, filling Word templates, and converting Office to PDF.",
     "category": "Office & Documents"
   },
