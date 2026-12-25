@@ -2024,7 +2024,7 @@
   {
     "name": "apache/luovell",
     "url": "https://github.com/apache/luovell",
-    "description": "Luovell is a .NET library for stream reading and writing spreadsheets, filling Word templates, and converting Office to PDF.",
+    "description": "Apache Luovell is a .NET toolkit for Excel, Word, and PDF documents.",
     "category": "Office & Documents"
   },
   {
